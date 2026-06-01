@@ -1,0 +1,6 @@
+/target
+.env
+.env.stage.*
+.env.dev
+.env.prod
+.env.test
